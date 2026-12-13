@@ -6,7 +6,7 @@ Estado actualizado a las 18:42: captura del libro, código actual y publicado, i
 
 Google aceptó la autorización de `sstconsultorescolombia@gmail.com`: ejecución de `esFalloDefinitivo` completada a las 18:38:18. La lectura directa de propiedades se realizó a las 18:39:02; UserProperties de esa cuenta y DocumentProperties estaban vacíos, comprobados expandiendo los objetos en el depurador. Se guardó `UserDocument_SST.dpapi` y se verificó su recuperación exacta. El bloqueo descrito más abajo queda resuelto.
 
-Inventario definitivo de ámbitos: ScriptProperties, 22 propiedades; UserProperties de Andrés, 7; UserProperties de sstconsultorescolombia, 0; DocumentProperties, 0. Se preservaron las ausencias.
+Inventario definitivo de ámbitos: ScriptProperties, 22 propiedades; UserProperties de la Dirección, 7; UserProperties de sstconsultorescolombia, 0; DocumentProperties, 0. Se preservaron las ausencias.
 
 El lector temporal volvió a retirarse. Comparación final de Código.gs contra el respaldo inicial: idéntico, SHA-256 `49e4edd4c12a25ac6d340e94115d4045ea3cad69b8098c0b20e7855797b3660b`. Comparación final de las 22 ScriptProperties: mismos nombres y valores. Permanecen los tres activadores originales. No se migró ni publicó.
 
@@ -39,7 +39,7 @@ Se guardaron cifrados mediante Windows DPAPI CurrentUser: las 22 ScriptPropertie
 
 Las propiedades se leyeron directamente de los campos del editor, sin ejecutar inicializadores ni funciones de credenciales. No se generaron propiedades ausentes, no se limpiaron residuos ni se rotaron claves. Los valores no están en este informe.
 
-La implementación activa se comprobó: Web Videoteca BD, Versión 1 del 9 de septiembre de 2026, 23:04, ejecutada como Andrés y acceso Cualquiera. ID: `AKfycbxP6AxuL-fSF_aMk4U2hXroWMotJM-_Z47ZjNahomwKmt2O-8ldQSoX-RboJEsaLLGRTA`. Se registró; no se editó.
+La implementación activa se comprobó: Web Videoteca BD, Versión 1 del 9 de septiembre de 2026, 23:04, ejecutada como la Dirección y acceso Cualquiera. ID: `AKfycbxP6AxuL-fSF_aMk4U2hXroWMotJM-_Z47ZjNahomwKmt2O-8ldQSoX-RboJEsaLLGRTA`. Se registró; no se editó.
 
 ## Verificación
 
@@ -112,15 +112,15 @@ La función ensayoCredencialesRestauradas terminó correctamente en Google (inic
 - UserProperties de SST y DocumentProperties vacíos, como en su respaldo.
 - Sin llamadas a proveedores, envío de avisos ni creación de activadores.
 
-Alcance: restauración funcional interna de la 6.19 en Google, bajo SST. No acredita la versión publicada anterior, la candidata 6.37, aceptación de claves por proveedores externos, OAuth externo, una publicación web ni trabajos automáticos. Las siete UserProperties de Andrés permanecen recuperadas y verificadas localmente; no se restauraron bajo otra identidad. La copia se mantuvo privada y no se añadieron permisos a otra cuenta para ampliar el ensayo.
+Alcance: restauración funcional interna de la 6.19 en Google, bajo SST. No acredita la versión publicada anterior, la candidata 6.37, aceptación de claves por proveedores externos, OAuth externo, una publicación web ni trabajos automáticos. Las siete UserProperties de la Dirección permanecen recuperadas y verificadas localmente; no se restauraron bajo otra identidad. La copia se mantuvo privada y no se añadieron permisos a otra cuenta para ampliar el ensayo.
 
 Cierre del ensayo: retirarCredencialesDelEnsayo finalizó con LIMPIEZA_OK (registro informativo 19:13:21), verificando cero ScriptProperties en la copia. Los valores originales siguen en producción y en los respaldos; no se rotaron ni revocaron. El archivo auxiliar de pruebas se conserva separado, sin secretos, para reproducibilidad. El Código.gs de la copia se leyó íntegramente mediante el editor y se comparó con el recuperado del respaldo: contenido idéntico normalizando únicamente retornos de carro (1.153.002 caracteres capturados). No se afirma identidad binaria de las representaciones del portapapeles con sus distintos saltos de línea.
 
 Estado final: ensayo funcional interno completado con los límites indicados; producción, sus activadores y su implementación publicada no se modificaron en este ensayo.
 
-## Clasificación de UserProperties de Andrés
+## Clasificación de UserProperties de la Dirección
 
-Se descifró en memoria el respaldo UserDocument_Andres.dpapi y se revisaron exclusivamente los nombres: FAIL_COUNT_2162, FAIL_COUNT_4777, FAIL_COUNT_2163, FAIL_COUNT_2160, FAIL_COUNT_2157, FAIL_COUNT_2155 y FAIL_COUNT_801. Las siete son contadores de fallos por fila, según el código 6.19 respaldado. Ninguna coincide con el patrón de credencial heredada <proveedor>_API_KEY. Esta captura no añade credenciales a la lista de rotación. Su restauración funcional bajo Andrés sigue sin ensayarse; los contadores son estado operativo por usuario y no deben trasladarse a SST como si fueran equivalentes.
+Se descifró en memoria el respaldo UserDocument_Andres.dpapi y se revisaron exclusivamente los nombres: FAIL_COUNT_2162, FAIL_COUNT_4777, FAIL_COUNT_2163, FAIL_COUNT_2160, FAIL_COUNT_2157, FAIL_COUNT_2155 y FAIL_COUNT_801. Las siete son contadores de fallos por fila, según el código 6.19 respaldado. Ninguna coincide con el patrón de credencial heredada <proveedor>_API_KEY. Esta captura no añade credenciales a la lista de rotación. Su restauración funcional bajo la Dirección sigue sin ensayarse; los contadores son estado operativo por usuario y no deben trasladarse a SST como si fueran equivalentes.
 
 La prueba de credenciales no se apoyó únicamente en igualdad de huellas: exigió que descifrar devolviera un valor no vacío para cada uno de los cinco secretos antes de comparar obtenerApiKey con ese valor. Esto, junto con la huella inicial/final idéntica, acredita la lectura con la HMAC recuperada para esas cinco propiedades en ese ensayo.
 

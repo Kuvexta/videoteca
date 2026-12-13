@@ -15,7 +15,7 @@
 
 La autorización exige `TIKTOK_REDIRECT_URI`, valida URL HTTPS de Apps Script terminada en `/exec` sin parámetros y no usa una URL automática como alternativa. Conserva estado, URL y Client Key en caché por 900 segundos. El canje utiliza la URL conservada. Si cambió el Client Key, exige comenzar otra autorización. No acepta estados del formato anterior.
 
-Se configuró la propiedad con la URL anterior mediante un instalador temporal limitado al proyecto y a las identidades activa/efectiva de Andrés. Verificó que ninguna otra propiedad cambiara y comprobó el retorno mediante la función real. Registro `TIKTOK_RETORNO_CONFIGURADO_OK`. El instalador se retiró antes de publicar; lectura posterior del editor coincide con el archivo corregido.
+Se configuró la propiedad con la URL anterior mediante un instalador temporal limitado al proyecto y a las identidades activa/efectiva de la Dirección. Verificó que ninguna otra propiedad cambiara y comprobó el retorno mediante la función real. Registro `TIKTOK_RETORNO_CONFIGURADO_OK`. El instalador se retiró antes de publicar; lectura posterior del editor coincide con el archivo corregido.
 
 El formulario de propiedades no permitió guardar porque había dos campos vacíos preexistentes. No se borraron ni se rellenaron esos campos. Primer intento del instalador se detuvo antes de escribir por `getUi()` no disponible desde el editor; se retiró esa comprobación, manteniendo cuenta y proyecto explícitos, y el segundo terminó correctamente.
 

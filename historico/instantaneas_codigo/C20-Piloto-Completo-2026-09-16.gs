@@ -10633,7 +10633,7 @@ function clasificarEnlaceNoVideo(url) {
   }
   /* [6.22] El clip. Lo trajo el export del 11/9: una sola fila, pero era la
      única de las 4.997 que acababa sin motivo propio, y el mensaje genérico le
-     decía a Andrés que «no se reconoce ninguna plataforma de video en
+     decía a la Dirección que «no se reconoce ninguna plataforma de video en
      twitch.tv» — que es falso y además confunde: Twitch sí está soportado, lo
      que no está es el clip, que en Helix se pide por /clips y no por /videos.
      Hasta que se pida, mejor nombrarlo. */

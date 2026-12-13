@@ -33,7 +33,7 @@ const comprobar = (n, c, d) => {
 
 console.log("\nVersión: " + VERSION_SCRIPT + "\n");
 
-/* Lo que cabe, medido sobre la captura de pantalla real de Andrés: el menú
+/* Lo que cabe, medido sobre la captura de pantalla real de la Dirección: el menú
    ocupaba 24 filas entre y=100 y y=862 (~32 px por fila) y la pantalla acaba
    en y≈930. Se deja margen: 26 filas. */
 const FILAS_UTILES = 26;

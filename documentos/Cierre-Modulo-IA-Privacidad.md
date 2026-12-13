@@ -21,7 +21,7 @@ El banco queda para revisión humana, en REVISION_MODULO_IA_INSTRUCCIONES_01.md.
 Carpeta local privada 2026-09-13_Modulo_IA: siete archivos DPAPI con recuperación y SHA-256 comprobados, incluyendo ScriptProperties con ambos accesos, Codigo_19, Index_5, módulo y revisión, Libro.xlsx y alcance. Complementa el integral anterior. Ventana de contraseña portable abierta. La subida a Drive de este complemento depende de que finalice el cifrado local.
 
 ## Portable completado
-Subido y verificado el 13/09/2026: https://drive.google.com/file/d/1p-8vgX1Bel69GTuVP_HL-BQ2nkFAofBK/view . Acceso Restringido, solo Andrés propietario. Diez archivos; recuperación sin DPAPI idéntica y contraseña incorrecta rechazada. Descarga cotejada con original, SHA-256 c994d787c613e8a959ac0ff767bd7c8ee8985b471e807b75e64c129f969504fc. Captura el módulo con ocho preguntas en BORRADOR. Conservar el integral anterior.
+Subido y verificado el 13/09/2026: https://drive.google.com/file/d/1p-8vgX1Bel69GTuVP_HL-BQ2nkFAofBK/view . Acceso Restringido, solo la Dirección propietario. Diez archivos; recuperación sin DPAPI idéntica y contraseña incorrecta rechazada. Descarga cotejada con original, SHA-256 c994d787c613e8a959ac0ff767bd7c8ee8985b471e807b75e64c129f969504fc. Captura el módulo con ocho preguntas en BORRADOR. Conservar el integral anterior.
 
 ## Aprobación humana aplicada — 13/09/2026, 01:29 Bogotá
 

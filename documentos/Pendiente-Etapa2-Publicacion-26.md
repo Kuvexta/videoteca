@@ -371,7 +371,7 @@ Renombrar sin tocarlos todos deja el sistema a medias.
    **Hecho y ensayado el 11/9.** Tres capas, en este orden:
 
    1. **Captura.** Los cuatro ámbitos de propiedades con sus ausencias preservadas
-      —22 de script, 7 de usuario de Andrés, 0 de la otra cuenta, 0 de documento—, código
+      —22 de script, 7 de usuario de la Dirección, 0 de la otra cuenta, 0 de documento—, código
       actual, portal, manifiesto, los archivos de la **Versión 1 publicada** por separado,
       dos exportaciones XLSX y el inventario. Cifrado con DPAPI y recuperación verificada
       byte a byte.
@@ -408,7 +408,7 @@ Renombrar sin tocarlos todos deja el sistema a medias.
      recuperable la única copia que sobrevive a perder el equipo. Su custodia necesita el
      mismo trato que el resto: guardada aparte del archivo, en un sitio del que se pueda
      recuperar, y comprobada — no solo recordada.
-   - **Las 7 propiedades de usuario de Andrés están respaldadas, pero no entendidas.** No
+   - **Las 7 propiedades de usuario de la Dirección están respaldadas, pero no entendidas.** No
      se restauraron en el ensayo, que corrió bajo la otra identidad. Antes de dar el
      respaldo por cerrado conviene mirar **cómo se llaman**: si alguna sigue el patrón
      `<proveedor>_API_KEY`, es una credencial heredada —`obtenerApiKey_` las lee de ahí— y
@@ -492,7 +492,7 @@ carácter contra el editor. Lo acreditado:
 | Rotación: caducidad exacta y los dos válidos en transición | `{"viejoValido":true,"nuevoValido":true,"caducidadExacta":true}` |
 | Revocación: el anterior deja de valer | `{"rotacionPendiente":false,"viejoValido":false,"nuevoValido":true}` |
 | El aviso de «Atención» desaparece solo | Sin cerrar y reabrir el panel |
-| Correo: enviado **y recibido** | Evento `prueba_de_canal`, ~16:50, confirmado por Andrés |
+| Correo: enviado **y recibido** | Evento `prueba_de_canal`, ~16:50, confirmado por la Dirección |
 | Limpieza | Filas 4973–4977 vaciadas, doce propiedades restauradas, cero activadores, auxiliar eliminado, `Código.gs` idéntico a `4e76e36e…` |
 
 Lo que **no** cubrió: la rotación probada fue la de un token de consulta temporal, no la de
@@ -619,7 +619,7 @@ Los dos primeros **no coinciden**. Es decir: lo que el portal sirve hoy es anter
 a lo que hay guardado en el editor. La 6.19 nunca llegó a publicarse, y con ella tampoco
 ninguna de las correcciones de seguridad posteriores. Conviene decirlo sin rodeos: **el
 portal en línea está sirviendo código anterior a las siete rondas de revisión**, y la
-implementación tiene acceso «Cualquiera» y se ejecuta como Andrés. Lo que se arregló desde
+implementación tiene acceso «Cualquiera» y se ejecuta como la Dirección. Lo que se arregló desde
 julio no está protegiendo a nadie todavía.
 
 Esto cambia dos cosas del plan, una a favor y otra en contra:
@@ -642,7 +642,7 @@ separado, que es exactamente lo que hacía falta.
 ### Confirmación de la implementación activa
 
 Consultada el 11/9: «Web Videoteca BD», Versión 1 del 9/9/2026 23:04, ejecutada como
-Andrés, acceso «Cualquiera», ID
+la Dirección, acceso «Cualquiera», ID
 `AKfycbxP6AxuL-fSF_aMk4U2hXroWMotJM-_Z47ZjNahomwKmt2O-8ldQSoX-RboJEsaLLGRTA`. Registrada,
 no editada. Después de actualizarla hay que comprobar que sirve exactamente la entrega
 aprobada.
@@ -825,7 +825,7 @@ la configuración del proyecto, así que van los tres.
 | SHA-256 del manifiesto | pendiente — anotar el de `appsscript.json` en la copia de ensayo y **compararlo** después con el de producción |
 | SHA-256 del paquete de pruebas | `6b18b4f69f7564df9d4a6d7c283fdd821d31cc3f1f1b4ffe54804757de5fa22b` — declarado por quien armó el paquete; verificar sobre el ZIP descargado |
 | Versión de Apps Script | pendiente — la asigna Google al guardar la instantánea |
-| ID de implementación | `AKfycbxP6AxuL-fSF_aMk4U2hXroWMotJM-_Z47ZjNahomwKmt2O-8ldQSoX-RboJEsaLLGRTA` («Web Videoteca BD», acceso Cualquiera, ejecutada como Andrés) |
+| ID de implementación | `AKfycbxP6AxuL-fSF_aMk4U2hXroWMotJM-_Z47ZjNahomwKmt2O-8ldQSoX-RboJEsaLLGRTA` («Web Videoteca BD», acceso Cualquiera, ejecutada como la Dirección) |
 | Estado de producción al 11/9 | editor `v2026.6.19` (`49e4edd4…`); publicado Versión 1 del 9/9 (`76a96b37…`). Ninguno es la candidata |
 | ID del proyecto | `1pv0v0_r60zn8rLc614fewTK6qS7BPYgNpr0d5LMvSmIAU_fC4YUEN4tZ` («Proyecto Videoteca BD») |
 | Inventario de activadores | cerrado el 11/9/2026: tres, todos de `andressuarezcarmona@gmail.com`; dos cuentas con acceso |

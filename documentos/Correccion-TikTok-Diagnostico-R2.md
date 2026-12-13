@@ -24,7 +24,7 @@ Fuentes oficiales contrastadas:
 
 ## Verificación real e instalación
 
-El editor previo coincidía exactamente con R1 normalizando los finales de línea. Diagnóstico temporal restringido al proyecto y a las identidades activa y efectiva de Andrés; consulta lista pública y hasta 100 videos pendientes sin escribir en las filas del catálogo. Solo registra estados y cantidades, nunca tokens ni respuestas completas.
+El editor previo coincidía exactamente con R1 normalizando los finales de línea. Diagnóstico temporal restringido al proyecto y a las identidades activa y efectiva de la Dirección; consulta lista pública y hasta 100 videos pendientes sin escribir en las filas del catálogo. Solo registra estados y cantidades, nunca tokens ni respuestas completas.
 
 Ejecución real del 12 de septiembre de 2026, 18:13, completada:
 - `video/list`, max_count=1: HTTP 200, error.code=ok, 0 videos, has_more=false.

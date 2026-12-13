@@ -6,7 +6,7 @@
  * separados por saltos de línea y el export no los entrecomilla. Leer ese
  * fichero línea a línea hace creer que hay miles de filas de apps.odoo.com en
  * el catálogo: no las hay —son la segunda y tercera línea de la celda de
- * Recursos de videos reales—. Yo mismo me lo creí y llegué a decirle a Andrés
+ * Recursos de videos reales—. Yo mismo me lo creí y llegué a decirle a la Dirección
  * que el 46 % del catálogo no eran videos.
  *
  * Para regenerarlo hay que volver a unir las líneas de continuación, y la

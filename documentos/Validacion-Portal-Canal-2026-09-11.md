@@ -2,7 +2,7 @@
 
 ## Canal
 
-Se configuró desde el panel original de producción, bajo la sesión única de Andrés:
+Se configuró desde el panel original de producción, bajo la sesión única de la Dirección:
 
 - Correo activo y destino `andressuarezcarmona@gmail.com`.
 - Telegram desactivado; sus campos estaban vacíos.

@@ -279,7 +279,7 @@ carácter contra el editor. Lo acreditado:
 | Rotación: caducidad exacta y los dos válidos en transición | `{"viejoValido":true,"nuevoValido":true,"caducidadExacta":true}` |
 | Revocación: el anterior deja de valer | `{"rotacionPendiente":false,"viejoValido":false,"nuevoValido":true}` |
 | El aviso de «Atención» desaparece solo | Sin cerrar y reabrir el panel |
-| Correo: enviado **y recibido** | Evento `prueba_de_canal`, ~16:50, confirmado por Andrés |
+| Correo: enviado **y recibido** | Evento `prueba_de_canal`, ~16:50, confirmado por la Dirección |
 | Limpieza | Filas 4973–4977 vaciadas, doce propiedades restauradas, cero activadores, auxiliar eliminado, `Código.gs` idéntico a `4e76e36e…` |
 
 Lo que **no** cubrió: la rotación probada fue la de un token de consulta temporal, no la de

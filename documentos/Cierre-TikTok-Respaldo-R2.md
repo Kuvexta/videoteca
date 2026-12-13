@@ -22,7 +22,7 @@ Es un complemento del respaldo integral del 11/9, que se conserva. No se recaptu
 
 Portable completado tras la entrada local de contraseña por el usuario. Se recuperó el contenido exacto sin DPAPI y se rechazó una contraseña incorrecta. Archivo `Videoteca_2026-09-12_R2_portable.7z`, SHA-256 `889fbf039a2686a01104132d8a6815acee1d2b2f06375b5a360ffd05b5e1741d`.
 
-Se subió a una carpeta nueva del Drive de Andrés porque la carpeta anterior pertenece a SST y esa sesión está cerrada. El cuadro de compartir acredita un único usuario (Andrés, propietario) y acceso general Restringido. No se modificaron permisos del respaldo anterior.
+Se subió a una carpeta nueva del Drive de la Dirección porque la carpeta anterior pertenece a SST y esa sesión está cerrada. El cuadro de compartir acredita un único usuario (la Dirección, propietario) y acceso general Restringido. No se modificaron permisos del respaldo anterior.
 
 - Carpeta: https://drive.google.com/drive/u/0/folders/1tkX_fjbA-FOzYlUpGBA6J1fwp-KXjrGn
 - Archivo: https://drive.google.com/file/d/1WyI2gg9EOe5qTwqjW_2HJtJTiSjc8ZFn/view

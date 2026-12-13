@@ -95,7 +95,7 @@ comprobar("«video no disponible» → cambiar el enlace",
 comprobar("una fila sana no está degradada", claseDeFilaDegradada("") === "");
 comprobar("la nota nueva desaconseja explícitamente inventar un título",
   src.indexOf("Escribirle un título NO lo arregla") !== -1);
-/* Las filas ya marcadas en la hoja de Andrés llevan el prefijo viejo para los
+/* Las filas ya marcadas en la hoja de la Dirección llevan el prefijo viejo para los
    DOS casos. Si no se reconocieran, se contarían para siempre como «falta el
    título» y nadie las corregiría: la ingesta ya no las toca. */
 comprobar("las filas marcadas ANTES de 6.20 se clasifican bien igual",

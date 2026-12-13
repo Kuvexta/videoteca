@@ -1,6 +1,6 @@
 # Revisión de recursos externos — 13/09/2026
 
-Revisión de solo lectura del código Codigo_18_Supervision.gs y de la configuración de Apps Script bajo Andrés.
+Revisión de solo lectura del código Codigo_18_Supervision.gs y de la configuración de Apps Script bajo la Dirección.
 
 ## Comprobado
 

@@ -21,7 +21,7 @@ Se actualizó el CSV de inventario: los horarios ya son lecturas actuales y el c
 creador ya está confirmado, no inferido de las capturas anteriores.
 
 **Estado: inventario global cerrado para las dos cuentas declaradas.** El usuario
-confirmó expresamente: «No, solo esas dos cuentas». Andrés tiene los tres activadores
+confirmó expresamente: «No, solo esas dos cuentas». La Dirección tiene los tres activadores
 propios registrados. En la consulta de `sstconsultorescolombia@gmail.com` los tres
 figuraban como «Otro usuario», sin activadores propios visibles. No se suman otra vez
 como si fueran tres activadores adicionales. Total consolidado: **tres**.
