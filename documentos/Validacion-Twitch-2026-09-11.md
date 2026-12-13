@@ -1,6 +1,6 @@
 # Validación de Twitch — 11/09/2026
 
-Tras el aviso del usuario de haber actualizado las credenciales, se ejecutó una comprobación temporal en producción con validación del ID de proyecto y usuario activo y efectivo Andrés.
+Tras el aviso del usuario de haber actualizado las credenciales, se ejecutó una comprobación temporal en producción con validación del ID de proyecto y usuario activo y efectivo «Dirección».
 
 Se leyeron y validaron los valores sellados de `API_KEY_TWITCH_CLIENT_ID` y `API_KEY_TWITCH_CLIENT_SECRET`, exigiendo previamente su existencia y la de MASTER_SECRET_HMAC. No se invocaron rutas heredadas ni se reutilizó TWITCH_APP_TOKEN de caché.
 

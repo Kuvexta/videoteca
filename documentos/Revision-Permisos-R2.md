@@ -28,6 +28,6 @@ Pendiente: definir si los supervisores solo consultan o también administran. Pr
 
 ## Hallazgo en Google Sheets
 
-La revisión real del cuadro Compartir mostró un único usuario explícito (Andrés, propietario), pero acceso general «Cualquier persona con el enlace», permiso Lector. Ese acceso directo al libro no aplica la identidad ni los filtros del portal. Se cambió a Restringido dentro del objetivo autorizado de separar los resultados por usuario. No se añadieron usuarios ni se cambiaron permisos de la implementación web.
+La revisión real del cuadro Compartir mostró un único usuario explícito (la Dirección, propietario), pero acceso general «Cualquier persona con el enlace», permiso Lector. Ese acceso directo al libro no aplica la identidad ni los filtros del portal. Se cambió a Restringido dentro del objetivo autorizado de separar los resultados por usuario. No se añadieron usuarios ni se cambiaron permisos de la implementación web.
 
 No se afirma acceso indebido ocurrido: se verificó la configuración, no un historial de consultas. Los enlaces de certificados, formularios y otros documentos necesitan una revisión separada. El código de producción no se modificó.

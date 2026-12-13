@@ -6,7 +6,7 @@
 
 Ejemplos: `01.00.00`, `01.03.02`, `02.00.00`.
 
-## Regla de etapa (decisión de Andrés, 2026-10-28)
+## Regla de etapa (decisión de la Dirección, 2026-10-28)
 
 | Primer segmento | Significado |
 |---|---|

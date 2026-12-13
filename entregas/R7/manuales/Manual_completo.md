@@ -1,6 +1,6 @@
 # Videoteca BD Manual de instalación y uso para el piloto
 
-Edición del 16 de septiembre de 2026. Dirigido a Andrés Alberto Suárez Carmona, administrador de Videoteca, y a los supervisores autorizados de Kuvexta. Uso personal, familiar adulto y capacitación de empleados.
+Edición del 16 de septiembre de 2026. Dirigido a la Dirección, que administra Videoteca, y a los supervisores autorizados de Kuvexta. Uso personal, familiar adulto y capacitación de empleados.
 
 Este manual cubre todas las áreas del sistema, sus funciones y cómo preparar los ensayos del grupo. Incluye una propuesta inicial de tres a cinco adultos; no limita las funciones que el grupo puede evaluar. Explica el trabajo del administrador en Google Sheets y el de los participantes en el portal. El paquete contiene Código 24 e Index 9, revisados localmente en esta entrega a partir del servidor y HTML publicados anteriormente. No instala nada ni cambia el sistema en producción al abrirlo.
 
@@ -222,7 +222,7 @@ Fuentes: https://platform.claude.com/docs/en/manage-claude/authentication y http
 
 ### Ollama
 
-Ollama ejecutado en el computador no queda disponible automáticamente para Apps Script. Desde Google, localhost se refiere a su entorno de ejecución, no al PC de Andrés; una IP doméstica privada tampoco es una dirección alcanzable desde allí. La base utiliza un modelo llama3.2:latest y un adaptador local sin un esquema completo de autenticación para una pasarela remota.
+Ollama ejecutado en el computador no queda disponible automáticamente para Apps Script. Desde Google, localhost se refiere a su entorno de ejecución, no al PC de la Dirección; una IP doméstica privada tampoco es una dirección alcanzable desde allí. La base utiliza un modelo llama3.2:latest y un adaptador local sin un esquema completo de autenticación para una pasarela remota.
 
 Para ensayar esta opción es necesario resolver primero esa conexión. Para habilitarla hace falta diseñar y probar una pasarela accesible de forma segura y adaptar la autenticación; no se recomienda abrir el puerto de Ollama sin protección. Referencia: https://docs.ollama.com/api/authentication .
 
@@ -355,7 +355,7 @@ El portal se dibuja entero con JavaScript. Si el navegador lo tiene desactivado 
 
 Debajo de Resultados el supervisor ve además el tiempo dedicado del mes, una fila por persona, y puede abrir el informe completo de cualquiera de ellas. Es la única capacidad que se le añadió, y se le añadió porque justificar horas de formación es precisamente su trabajo; no lleva consigo ningún permiso de escritura, y exportar ese informe al libro sigue siendo cosa del administrador. El capítulo 29 explica qué significa cada cifra y, sobre todo, qué no mide.
 
-La exigencia acordada es que Andrés y los supervisores autorizados vean todos los resultados y cada participante solo los suyos. Antes del piloto pruebe esto con dos participantes. El libro de Sheets debe seguir reservado al administrador: compartir el libro completo con un supervisor elude la separación del portal.
+La exigencia acordada es que la Dirección y los supervisores autorizados vean todos los resultados y cada participante solo los suyos. Antes del piloto pruebe esto con dos participantes. El libro de Sheets debe seguir reservado al administrador: compartir el libro completo con un supervisor elude la separación del portal.
 
 **Administrador.** Además de Resultados, tiene Administración con las pestañas Panel, Actividad, Sugerencias, Incidencias, Añadir video, Armar módulo e Identidad. Panel resume operación; Actividad permite revisar acciones; Sugerencias e Incidencias organizan aportes y problemas; Añadir video incorpora un enlace; Armar módulo prepara la estructura; Identidad ayuda a comprobar el contexto efectivo. La gestión completa de claves y proveedores sigue en la hoja.
 
@@ -363,7 +363,7 @@ El frontend no debe contener Client secret ni claves API. Sus controles visuales
 
 ## 12 Caso práctico de capacitación con empleados
 
-### Preparación por Andrés
+### Preparación por la Dirección
 
 Use el módulo **IA práctica de una idea a instrucciones claras**, ID `ia_instrucciones_claras_01`. En la instalación ensayada contiene una fuente, video `60yoGZZHZzI`, ocho preguntas, umbral 80 % y hasta tres intentos. La revisión histórica documenta ocho preguntas CURADA/VALIDADA y ningún examen real presentado durante esa intervención. Compruebe ese estado actual antes de invitar al grupo.
 
@@ -377,7 +377,7 @@ Ana es una identidad ficticia de ejemplo. Entra con su clave, abre Módulos, ve 
 
 Ana responde las ocho preguntas y entrega. Supongamos que obtiene siete respuestas correctas de ocho, todas con el mismo peso: 87,5 %. Es un ejemplo de cálculo, no un resultado real registrado. Correspondería al nivel Competente con brechas; revisa el refuerzo de la pregunta fallada. Si no hay plantilla de certificados, se conserva el resultado sin prometer un PDF.
 
-El supervisor abre Resultados y localiza el intento de Ana. Otro participante inicia sesión y comprueba que no ve ese resultado. Andrés revisa si hubo una sola entrega, si los tiempos son razonables para el recorrido y si apareció alguna incidencia. Al final reúne comentarios del grupo y decide si ampliar a cinco personas o corregir primero.
+El supervisor abre Resultados y localiza el intento de Ana. Otro participante inicia sesión y comprueba que no ve ese resultado. La Dirección revisa si hubo una sola entrega, si los tiempos son razonables para el recorrido y si apareció alguna incidencia. Al final reúne comentarios del grupo y decide si ampliar a cinco personas o corregir primero.
 
 ### Reproducir el módulo en una instalación nueva sin IA
 
@@ -406,13 +406,13 @@ Verifique el correo antes de crearla: la hoja de miembros no admite repetir el m
 
 ### Caso familiar completo
 
-Andrés crea una copia familiar independiente y agrega dos videos de herramientas digitales revisados. Crea el módulo Seguridad y organización digital en casa, con contenido apto para adultos y sin datos de la empresa. Invita a dos familiares adultos como member. Cada uno recibe su propia clave, entra, estudia y guarda notas.
+La Dirección crea una copia familiar independiente y agrega dos videos de herramientas digitales revisados. Crea el módulo Seguridad y organización digital en casa, con contenido apto para adultos y sin datos de la empresa. Invita a dos familiares adultos como member. Cada uno recibe su propia clave, entra, estudia y guarda notas.
 
-Si quiere evaluar, Andrés prepara preguntas y las valida antes de habilitar la prueba. Con dos fuentes y umbral 80 %, ambos contenidos deben completarse por el redondeo. Cada familiar consulta sus resultados; Andrés consulta los del conjunto como administrador. Si el objetivo solo es aprender, puede usar el catálogo sin crear examen ni certificado.
+Si quiere evaluar, la Dirección prepara preguntas y las valida antes de habilitar la prueba. Con dos fuentes y umbral 80 %, ambos contenidos deben completarse por el redondeo. Cada familiar consulta sus resultados; la Dirección consulta los del conjunto como administrador. Si el objetivo solo es aprender, puede usar el catálogo sin crear examen ni certificado.
 
 Una reunión familiar puede organizarse manualmente fuera del portal; no se debe indicar al participante que busque un calendario que este HTML no muestra. Las funciones de calendario del servidor requieren integración y autorización de Google; crear un evento puede generar notificaciones reales según su configuración. No son necesarias para este ejemplo.
 
-Al finalizar, Andrés recoge comentarios, cierra accesos que ya no se necesiten y hace una copia de seguridad de la instalación familiar. Las notas y resultados no se copian al libro de empleados.
+Al finalizar, la Dirección recoge comentarios, cierra accesos que ya no se necesiten y hace una copia de seguridad de la instalación familiar. Las notas y resultados no se copian al libro de empleados.
 
 ## 14 Certificados informes y recursos vinculados
 

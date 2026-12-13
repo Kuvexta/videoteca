@@ -6,7 +6,7 @@ Después de que el usuario corrigiera la credencial, se repitió exactamente la 
 
 Se retiró la función temporal y se verificó igualdad exacta del servidor leído antes y después de la prueba. No se modificaron otros archivos ni se publicó. El resultado no acredita por sí mismo que el token anterior haya sido revocado en Vimeo: ese punto requiere confirmación o comprobación separada. El fallo previo que sigue se conserva como historial.
 
-El usuario informó que había pegado Vimeo. Se comprobó la credencial guardada en producción, bajo usuario activo y efectivo Andrés y con el ID exacto del proyecto verificado.
+El usuario informó que había pegado Vimeo. Se comprobó la credencial guardada en producción, bajo usuario activo y efectivo «Dirección» y con el ID exacto del proyecto verificado.
 
 Una función temporal leyó `API_KEY_VIMEO`, exigió la existencia previa de `MASTER_SECRET_HMAC`, validó el valor sellado con `descifrar_` y realizó una sola consulta autenticada a `https://api.vimeo.com/videos/1189845345?fields=uri,name`. El identificador procede del catálogo entregado. No usó la ruta pública oEmbed, no siguió redirecciones y no imprimió credenciales ni cuerpos de respuesta.
 

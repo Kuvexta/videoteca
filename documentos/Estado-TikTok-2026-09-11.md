@@ -1,6 +1,6 @@
 # Estado de TikTok
 
-Tras el aviso del usuario, se inspeccionaron las propiedades visibles del proyecto de producción bajo Andrés, sin modificar sus valores ni imprimir secretos.
+Tras el aviso del usuario, se inspeccionaron las propiedades visibles del proyecto de producción bajo la Dirección, sin modificar sus valores ni imprimir secretos.
 
 Están presentes `API_KEY_TIKTOK_CLIENT_KEY` y `API_KEY_TIKTOK_CLIENT_SECRET`. No aparecen `API_KEY_TIKTOK_REFRESH_TOKEN` ni `TIKTOK_OPEN_ID` entre las 28 propiedades del script. Esta inspección acredita presencia, no aceptación de las credenciales por TikTok.
 

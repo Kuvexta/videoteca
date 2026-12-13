@@ -384,7 +384,7 @@ Renombrar sin tocarlos todos deja el sistema a medias.
    **Hecho y ensayado el 11/9.** Tres capas, en este orden:
 
    1. **Captura.** Los cuatro ámbitos de propiedades con sus ausencias preservadas
-      —22 de script, 7 de usuario de Andrés, 0 de la otra cuenta, 0 de documento—, código
+      —22 de script, 7 de usuario de la Dirección, 0 de la otra cuenta, 0 de documento—, código
       actual, portal, manifiesto, los archivos de la **Versión 1 publicada** por separado,
       dos exportaciones XLSX y el inventario. Cifrado con DPAPI y recuperación verificada
       byte a byte.
@@ -420,7 +420,7 @@ Renombrar sin tocarlos todos deja el sistema a medias.
    - **La contraseña del portable: confirmada su custodia separada** por el usuario.
      Queda anotado que abrir el archivo acredita que esa contraseña funciona, no que
      exista una segunda vía de recuperarla.
-   - **Las 7 propiedades de usuario de Andrés: resuelto.** Se revisaron **solo los
+   - **Las 7 propiedades de usuario de la Dirección: resuelto.** Se revisaron **solo los
      nombres** y las siete son `FAIL_COUNT_<fila>`: contadores de fallos por fila, estado
      operativo por usuario. Ninguna sigue el patrón `<proveedor>_API_KEY`, así que **no
      hay credenciales heredadas** ahí y la lista de rotación no cambia. Tampoco se
@@ -468,9 +468,9 @@ los crea por código, y por eso nunca se crea un alias público para hacerlos ap
 
 ## 5.bis. El panel dijo «0 disparadores»: qué pudo pasar y cómo salir de dudas
 
-> **Cierre a las 19:55 del 11/9:** al dejar solo la sesión Andrés, la misma prueba devolvió usuario activo y efectivo Andrés, proyecto/libro correctos y tres activadores; `ui.alert` se mostró y se cerró correctamente. El botón original de inventario también mostró tres en pantalla. Queda descartada para este incidente la conclusión general «el panel no puede hablar». Se retiró el diagnóstico y se restauró exactamente la 6.37. Mantener una sola sesión para administrar; no se probaron por extensión todas las acciones ni la rotación. Evidencia completa: `REVISION_PANEL_IDENTIDAD_2026-09-11.md` y `DIAGNOSTICO_PANEL_SESION_UNICA_2026-09-11.json`.
+> **Cierre a las 19:55 del 11/9:** al dejar solo la sesión «Dirección», la misma prueba devolvió usuario activo y efectivo «Dirección», proyecto/libro correctos y tres activadores; `ui.alert` se mostró y se cerró correctamente. El botón original de inventario también mostró tres en pantalla. Queda descartada para este incidente la conclusión general «el panel no puede hablar». Se retiró el diagnóstico y se restauró exactamente la 6.37. Mantener una sola sesión para administrar; no se probaron por extensión todas las acciones ni la rotación. Evidencia completa: `REVISION_PANEL_IDENTIDAD_2026-09-11.md` y `DIAGNOSTICO_PANEL_SESION_UNICA_2026-09-11.json`.
 
-> **Actualización verificada a las 19:50 del 11/9:** el diagnóstico devuelto directamente a la página confirmó usuario activo y efectivo `sstconsultorescolombia@gmail.com`, proyecto y libro correctos, cero activadores propios y `ui.alert` rechazado por falta de acceso. La identidad ya no es hipótesis. No se puede generalizar el fallo a todos los paneles: falta repetir bajo una sesión con solo Andrés. Detalle y evidencia: `REVISION_PANEL_IDENTIDAD_2026-09-11.md` y `DIAGNOSTICO_PANEL_2026-09-11.json`. La narración que sigue describe la investigación anterior; sus afirmaciones generales sobre imposibilidad de diálogos quedan limitadas por esta comprobación. El diagnóstico temporal se retiró y la 6.37 quedó restaurada.
+> **Actualización verificada a las 19:50 del 11/9:** el diagnóstico devuelto directamente a la página confirmó usuario activo y efectivo `sstconsultorescolombia@gmail.com`, proyecto y libro correctos, cero activadores propios y `ui.alert` rechazado por falta de acceso. La identidad ya no es hipótesis. No se puede generalizar el fallo a todos los paneles: falta repetir bajo una sesión con solo la Dirección. Detalle y evidencia: `REVISION_PANEL_IDENTIDAD_2026-09-11.md` y `DIAGNOSTICO_PANEL_2026-09-11.json`. La narración que sigue describe la investigación anterior; sus afirmaciones generales sobre imposibilidad de diálogos quedan limitadas por esta comprobación. El diagnóstico temporal se retiró y la 6.37 quedó restaurada.
 
 A las 19:21:21 la migración lanzada **desde el panel** informó «No hay ningún disparador
 con nombre antiguo. Instalados ahora mismo: 0». Dos minutos después, un lanzador temporal
@@ -487,13 +487,13 @@ descartara.
 este proyecto hay dos cuentas, y la otra —`sstconsultorescolombia`— tiene **cero**
 activadores propios: se comprobó en el inventario del 11/9. Una llamada ejecutada bajo esa
 identidad devolvería exactamente 0. Encaja con lo observado sin necesidad de suponer nada
-más. Pero encajar no es demostrar, y el encabezado mostraba Andrés, así que queda como
+más. Pero encajar no es demostrar, y el encabezado mostraba «Dirección», así que queda como
 hipótesis principal, no como diagnóstico.
 
 ### Lo comprobado el 11/9 a las 19:44
 
-El registro no zanjó la identidad: `_Log_Actividad` tiene filas de Andrés a las 19:19:24 y
-19:20:38, y las tres migraciones a las 19:23:5x, también de Andrés, pero **ninguna fila del
+El registro no zanjó la identidad: `_Log_Actividad` tiene filas de la Dirección a las 19:19:24 y
+19:20:38, y las tres migraciones a las 19:23:5x, también de la Dirección, pero **ninguna fila del
 panel a las 19:21**. Y el dato tiene un techo que conviene recordar: esa columna guarda
 `Session.getActiveUser()`, no el usuario efectivo, y la función se salta la hoja cuando no
 hay libro activo y se traga sus propios errores de escritura. Ausencia de filas no es
@@ -554,7 +554,7 @@ consecuencias reales:
   el registro de quién tiene qué deja de ser cierto.
 - Peor: cualquier acción del panel que **cree un activador** lo crearía a nombre de la otra
   cuenta. Ese activador correría bajo esa identidad y **no aparecería** en la lista de
-  Andrés — un huérfano exactamente del tipo que todo el trabajo de inventario existía para
+  la Dirección — un huérfano exactamente del tipo que todo el trabajo de inventario existía para
   evitar.
 
 Hasta aclararlo, las acciones sensibles se lanzan como se lanzó la migración: desde una
@@ -598,7 +598,7 @@ carácter contra el editor. Lo acreditado:
 | Rotación: caducidad exacta y los dos válidos en transición | `{"viejoValido":true,"nuevoValido":true,"caducidadExacta":true}` |
 | Revocación: el anterior deja de valer | `{"rotacionPendiente":false,"viejoValido":false,"nuevoValido":true}` |
 | El aviso de «Atención» desaparece solo | Sin cerrar y reabrir el panel |
-| Correo: enviado **y recibido** | Evento `prueba_de_canal`, ~16:50, confirmado por Andrés |
+| Correo: enviado **y recibido** | Evento `prueba_de_canal`, ~16:50, confirmado por la Dirección |
 | Limpieza | Filas 4973–4977 vaciadas, doce propiedades restauradas, cero activadores, auxiliar eliminado, `Código.gs` idéntico a `4e76e36e…` |
 
 Lo que **no** cubrió: la rotación probada fue la de un token de consulta temporal, no la de
@@ -725,7 +725,7 @@ Los dos primeros **no coinciden**. Es decir: lo que el portal sirve hoy es anter
 a lo que hay guardado en el editor. La 6.19 nunca llegó a publicarse, y con ella tampoco
 ninguna de las correcciones de seguridad posteriores. Conviene decirlo sin rodeos: **el
 portal en línea está sirviendo código anterior a las siete rondas de revisión**, y la
-implementación tiene acceso «Cualquiera» y se ejecuta como Andrés. Lo que se arregló desde
+implementación tiene acceso «Cualquiera» y se ejecuta como la Dirección. Lo que se arregló desde
 julio no está protegiendo a nadie todavía.
 
 Esto cambia dos cosas del plan, una a favor y otra en contra:
@@ -748,7 +748,7 @@ separado, que es exactamente lo que hacía falta.
 ### Confirmación de la implementación activa
 
 Consultada el 11/9: «Web Videoteca BD», Versión 1 del 9/9/2026 23:04, ejecutada como
-Andrés, acceso «Cualquiera», ID
+la Dirección, acceso «Cualquiera», ID
 `AKfycbxP6AxuL-fSF_aMk4U2hXroWMotJM-_Z47ZjNahomwKmt2O-8ldQSoX-RboJEsaLLGRTA`. Registrada,
 no editada. Después de actualizarla hay que comprobar que sirve exactamente la entrega
 aprobada.
@@ -931,7 +931,7 @@ la configuración del proyecto, así que van los tres.
 | SHA-256 del manifiesto | pendiente — anotar el de `appsscript.json` en la copia de ensayo y **compararlo** después con el de producción |
 | SHA-256 del paquete de pruebas | `6b18b4f69f7564df9d4a6d7c283fdd821d31cc3f1f1b4ffe54804757de5fa22b` — declarado por quien armó el paquete; verificar sobre el ZIP descargado |
 | Versión de Apps Script | pendiente — la asigna Google al guardar la instantánea |
-| ID de implementación | `AKfycbxP6AxuL-fSF_aMk4U2hXroWMotJM-_Z47ZjNahomwKmt2O-8ldQSoX-RboJEsaLLGRTA` («Web Videoteca BD», acceso Cualquiera, ejecutada como Andrés) |
+| ID de implementación | `AKfycbxP6AxuL-fSF_aMk4U2hXroWMotJM-_Z47ZjNahomwKmt2O-8ldQSoX-RboJEsaLLGRTA` («Web Videoteca BD», acceso Cualquiera, ejecutada como la Dirección) |
 | Estado de producción al 11/9, noche | editor: **6.37 instalada**; activadores **migrados** a nombres privados; publicado: sigue la Versión 1 del 9/9 (`76a96b37…`). El editor anterior era `v2026.6.19` (`49e4edd4…`), respaldado |
 | ID del proyecto | `1pv0v0_r60zn8rLc614fewTK6qS7BPYgNpr0d5LMvSmIAU_fC4YUEN4tZ` («Proyecto Videoteca BD») |
 | Inventario de activadores | cerrado el 11/9/2026: tres, todos de `andressuarezcarmona@gmail.com`; dos cuentas con acceso |
